@@ -1,1 +1,1 @@
-Welcome to the spriteflexjs wiki!
+1. [how to run](how-run)

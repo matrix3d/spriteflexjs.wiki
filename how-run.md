@@ -1,8 +1,6 @@
 1. download [flexjs sdk](https://flex.apache.org/installer.html).
 1. download spriteflexjs source.
-1. run with windows
-  run the bat,replace sdk path,and main var with your.
-[https://github.com/matrix3d/spriteflexjs/blob/master/test/build.bat](https://github.com/matrix3d/spriteflexjs/blob/master/test/build.bat)
+1. run with windows run the bat,replace sdk path,and main var with your [https://github.com/matrix3d/spriteflexjs/blob/master/test/build.bat](https://github.com/matrix3d/spriteflexjs/blob/master/test/build.bat)
 
 <pre>set FLEX_HOME=d:/sdk/flexjs7
 ::set main=TestBitmapDraw
@@ -16,8 +14,7 @@ set ARGS=-remove-circulars
 ::set ARGS=-remove-circulars -js-compiler-option="--compilation_level WHITESPACE_ONLY"
 start %FLEX_HOME%/js/bin/mxmlc %ARGS% -external-library-path="%FLEX_HOME%\js\libs\js.swc" -compiler.source-path=../src src/%main%.as -define=CONFIG::as_only,false -define=CONFIG::js_only,true</pre>
 
-1.run with mac 
- run the bat,replace sdk path,and main var with your.
+1.run with mac run the bat,replace sdk path,and main var with your.
 <pre>#set FLEX_HOME=d:/sdk/flexjs7 
 FLEX_HOME=/FlexSDK/FlexJSNightly 
 MXMLC_PATH="$FLEX_HOME/js/bin/mxmlc" 

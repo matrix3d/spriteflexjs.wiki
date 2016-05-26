@@ -1,7 +1,7 @@
 1. download [flexjs sdk](https://flex.apache.org/installer.html).
 1. download spriteflexjs source.
 1. run with windows
- run the bat,replace sdk path,and main var with your.
+  run the bat,replace sdk path,and main var with your.
 [https://github.com/matrix3d/spriteflexjs/blob/master/test/build.bat](https://github.com/matrix3d/spriteflexjs/blob/master/test/build.bat)
 
 <pre>set FLEX_HOME=d:/sdk/flexjs7

@@ -1,3 +1,4 @@
+# windows
 * download [flexjs sdk](https://flex.apache.org/installer.html).
 * download [spriteflexjs source](https://codeload.github.com/matrix3d/spriteflexjs/zip/master).
 * run with windows run the bat,replace sdk path,and main var with your [https://github.com/matrix3d/spriteflexjs/blob/master/test/build.bat](https://github.com/matrix3d/spriteflexjs/blob/master/test/build.bat)
@@ -10,6 +11,7 @@ set ARGS=-remove-circulars
 start %FLEX_HOME%/js/bin/mxmlc %ARGS% -external-library-path="%FLEX_HOME%\js\libs\js.swc" -compiler.source-path=../src src/%main%.as -define=CONFIG::as_only,false -define=CONFIG::js_only,true
 ```
 
+# mac
 * run with mac run the bat,replace sdk path,and main var with your.
 ```
 #set FLEX_HOME=d:/sdk/flexjs7 

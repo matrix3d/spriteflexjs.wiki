@@ -1,4 +1,4 @@
-* download [flexjs sdk](http://royale.apache.org/download/).
+* download [royale sdk](http://royale.apache.org/download/).
 * download [spriteflexjs source](https://codeload.github.com/matrix3d/spriteflexjs/zip/master).
 
 # windows

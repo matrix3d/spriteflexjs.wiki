@@ -6,3 +6,6 @@
 - [ ] Add a vscode project template
 - [ ] Better official website and tutorial
 - [ ] mixed render with threejs
+- [ ] filters
+- [ ] scrollRect
+- [ ] mask

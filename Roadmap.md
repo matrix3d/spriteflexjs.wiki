@@ -1,4 +1,4 @@
-- [ ] Optimize webgl TextField for better performance and support for htmltext and more
+- [x] Optimize webgl TextField for better performance and support for htmltext and more
 - [ ] Optimize webgl vector rendering
 - [ ] Add an open source ui library, such as mornui
 - [ ] Optimize webgl rendering performance
